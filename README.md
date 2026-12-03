@@ -1,5 +1,12 @@
 # VLC for Android
 
+> **This is a personal fork.** It adds volume normalization with loudness
+> analysis, Android Auto and voice search fixes, a queue-keeping "tap to play",
+> and subtitles that stay on screen in the crop scale modes. See
+> [VOLUME_NORMALIZATION.md](VOLUME_NORMALIZATION.md) for what changed and why.
+> APKs are on the [releases page](https://github.com/aljaz77/vlc-android/releases).
+> Everything below is upstream's README.
+
 This is the official **Android** port of [VLC](https://videolan.org/vlc/).
 
 VLC on Android plays all the same files as the classical version of VLC, and features a media database
