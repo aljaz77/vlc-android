@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Overrides libVLC's own vlc_video_layout.xml (inflated by org.videolan.libvlc.util.VLCVideoLayout).
+    It is a copy of libVLC's layout with one change: the subtitles surface is a SubtitlesSurfaceView,
+    which keeps the subtitles inside the visible area when the scale mode makes the video surface
+    larger than the screen. Keep the ids in step with libVLC: its VideoHelper looks them up.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/player_surface_frame"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:foregroundGravity="clip_horizontal|clip_vertical"
+    tools:ignore="true">
+
+    <ViewStub
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:inflatedId="@+id/surface_video"
+        android:layout="@layout/surface_view"
+        android:id="@+id/surface_stub"
+        android:layout_gravity="center"/>
+
+    <ViewStub
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:layout="@layout/vlc_subtitles_surface_view"
+        android:inflatedId="@+id/surface_subtitles"
+        android:id="@+id/subtitles_surface_stub" />
+
+    <ViewStub
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout="@layout/texture_view"
+        android:inflatedId="@+id/texture_video"
+        android:id="@+id/texture_stub"
+        android:layout_gravity="center" />
+</FrameLayout>

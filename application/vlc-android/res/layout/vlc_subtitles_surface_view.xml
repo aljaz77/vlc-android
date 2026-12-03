@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The subtitles surface inflated by vlc_video_layout.xml, see SubtitlesSurfaceView. -->
+<org.videolan.vlc.gui.view.SubtitlesSurfaceView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
